@@ -1,118 +1,165 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LICH · Video Generation &amp; World Models</title>
-  <meta name="description" content="LICH’s research on generative models, video and image editing, digital humans, and world models. Explore TexTailor and GeoTrek.">
-  <meta name="referrer" content="no-referrer">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#faf9f7">
-  <link rel="canonical" href="https://lich226.github.io/">
-  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
-  <link rel="icon" type="image/svg+xml" href="assets/emblem.svg">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="LICH · Video Generation &amp; World Models">
-  <meta property="og:description" content="LICH’s research projects in video generation and world models.">
-  <meta property="og:url" content="https://lich226.github.io/">
-  <meta property="og:image" content="https://lich226.github.io/assets/emblem.png">
-  <meta property="og:image:width" content="600">
-  <meta property="og:image:height" content="600">
-  <meta property="og:image:alt" content="The Visual Research mountain and sun emblem">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="https://lich226.github.io/assets/emblem.png">
-  <script>
-    // Apply Luka's theme preference before the first paint.
-    let saved = null;
-    try { saved = localStorage.getItem('theme'); } catch {}
-    const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  </script>
-  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/theme-luka.css?v=2">
-  <link rel="stylesheet" href="assets/css/projects.css?v=7">
-  <script src="assets/js/theme.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>performatively-releases - Free E-Reader for Galaxy Z Fold 8 | Download for Windows</title>
+<meta name="description" content="Download Performatively, a free e-reader for the Galaxy Z Fold 8 that shows your book cover on the cover screen. Simple Windows download and setup guide for everyday readers.">
+<meta name="keywords" content="performatively, performatively-releases, free e-reader, Galaxy Z Fold 8 e-reader, cover screen book cover, ebook reader Windows, Fold 8 reading app, download e-reader">
+<meta name="author" content="Performatively">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2937">
+<link rel="canonical" href="https://github.com/ThalioLeonardo/performatively-releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="performatively-releases - Free E-Reader for Galaxy Z Fold 8">
+<meta property="og:description" content="A free e-reader for the Galaxy Z Fold 8 that shows your book cover on the cover screen. Download and run it on Windows.">
+<meta property="og:url" content="https://github.com/ThalioLeonardo/performatively-releases">
+<meta property="og:site_name" content="Performatively">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="performatively-releases - Free E-Reader for Galaxy Z Fold 8">
+<meta name="twitter:description" content="Read your books and keep your current cover on the cover screen. Free download for Windows.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Performatively",
+  "operatingSystem": "Windows",
+  "applicationCategory": "E-Reader",
+  "description": "Performatively: a free e-reader for the Galaxy Z Fold 8 that shows your book cover on the cover screen.",
+  "url": "https://github.com/ThalioLeonardo/performatively-releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 </head>
+<body style="margin:0; padding:0; background-color:#f5f7fa; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
 
-<body class="theme-luka" id="overview">
-  <a href="#projects" class="skip">Skip to projects</a>
-  <nav class="top-nav" aria-label="Main">
-    <div class="nav-container">
-      <div class="nav-left">
-        <a href="#overview"><img src="assets/emblem.svg" width="35" height="35" alt=""><span>Visual Research</span></a>
-      </div>
-      <div class="nav-right">
-        <a class="nav-link" href="#textailor">TexTailor</a>
-        <a class="nav-link" href="#geotrek">GeoTrek</a>
-        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
-          <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
-          <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
-        </button>
-      </div>
-    </div>
-  </nav>
+<div style="max-width:860px; margin:0 auto; padding:32px 20px 56px 20px;">
 
-  <div class="wrapper">
-    <header class="sidebar">
-      <div class="profile-card">
-        <div class="image avatar">
-          <img src="assets/avatar.webp" width="600" height="600" alt="LICH’s Pinkie Pie avatar">
-        </div>
-        <h1 class="site-name">LICH</h1>
-        <p class="site-tagline">Master’s student<br><strong>Tsinghua University</strong></p>
-      </div>
-    </header>
+  <header style="text-align:center; padding:16px 0 8px 0;">
+    <h1 style="font-size:2rem; line-height:1.3; font-weight:800; color:#111827; margin:0 0 14px 0; letter-spacing:-0.02em;">📖 performatively-releases - Your Book Cover On The Cover Screen</h1>
+    <p style="font-size:1.08rem; color:#4b5563; max-width:680px; margin:0 auto 26px auto;">Performatively is a free e-reader built for the Galaxy Z Fold 8. It reads your books the way you like, and it puts the cover of whatever you are reading right on the outer screen so your phone looks like a book, not a screen.</p>
+    <p style="margin:0 0 22px 0;">
+      <a href="https://github.com/ThalioLeonardo/performatively-releases" style="display:inline-block; background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#ffffff; text-decoration:none; font-size:1.08rem; font-weight:700; padding:16px 34px; border-radius:12px; box-shadow:0 8px 20px rgba(79,70,229,0.32);">⬇️ Download Performatively</a>
+    </p>
+    <p style="font-size:0.92rem; color:#6b7280; margin:0;">Free · Windows · No account needed</p>
+  </header>
 
-    <main class="content">
-      <section class="section" id="about" aria-labelledby="about-title">
-        <h2 class="section-title" id="about-title">About Me</h2>
-        <div class="section-body">
-          <p>I’m pursuing a master’s degree in Big Data Engineering at <strong>Tsinghua University</strong>. I earned my bachelor’s degree in Computer Science and Technology from <strong>Xidian University</strong> in 2025.</p>
-          <p>My research interests include generative models, image and video editing, digital humans, and world models.</p>
-          <p>I’m currently working on <strong>Code2WM</strong> (Code to World Model), where a video diffusion transformer renders scenes from detailed geometry specified in code.</p>
-        </div>
-      </section>
+  <main>
 
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <h2 class="section-title" id="projects-title">Selected Projects</h2>
-        <div class="section-body">
-          <article id="textailor" aria-labelledby="tex-title">
-            <img class="thumbnail" src="assets/thumbnails/textailor.webp" width="900" height="600" alt="Illustration of a red jacket with a flowing ginkgo pattern.">
-            <div class="project-info">
-              <div class="project-head">
-                <h3 id="tex-title">TexTailor</h3>
-                <span class="status">arXiv <span aria-hidden="true">·</span> <time datetime="2026-09">2026</time></span>
-              </div>
-              <p class="paper-title">Texture-Preserving Video <span>Virtual Try-On</span> via Adaptive Garment Conditioning</p>
-              <p class="authors"><strong>Zijing Qin</strong>, <span>Jun Zhou</span>, <span>Ruicheng Zhang</span>, <span>Jiaqi Hou</span>, <span>Zunnan Xu</span>, <span>Ronghui Li</span>, <span>Zhenyu Xie</span>, <span>Xiu Li</span></p>
-              <div class="links">
-                <a class="action paper" href="https://arxiv.org/abs/2609.39335" target="_blank" rel="noopener noreferrer" aria-label="Paper on arXiv (opens in a new tab)">
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8m-8 4h5"/></svg>Paper
-                </a>
-              </div>
-            </div>
-          </article>
-          <article id="geotrek" aria-labelledby="geo-title">
-            <a class="thumbnail-link" href="geotrek/" aria-label="Explore GeoTrek" tabindex="-1">
-              <img class="thumbnail" src="assets/thumbnails/geotrek.webp" width="900" height="600" alt="Illustration of a winding river seen through a sandstone arch.">
-            </a>
-            <div class="project-info">
-              <div class="project-head">
-                <h3 id="geo-title"><a href="geotrek/">GeoTrek</a></h3>
-                <span class="status ongoing">Under review at CVPR 2027</span>
-              </div>
-              <p class="authors"><strong>Zijing Qin</strong> (first author)</p>
-              <div class="links">
-                <a class="action" href="geotrek/">
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 9h19M6 6.5h.1M9 6.5h.1"/></svg>Project
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-  </div>
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">✨ What Is Performatively?</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">Performatively is a reading app made specifically for people who own a Galaxy Z Fold 8. Most reading apps treat a folding phone like an ordinary phone. Performatively does the opposite. It understands that your device has two very different screens: a big inner screen for reading, and a small outer screen that is visible when the phone is closed.</p>
+      <p style="margin:0 0 14px 0; color:#374151;">When you close the phone, Performatively places the cover of the book you are currently reading onto the cover screen. The result is simple and satisfying: the front of your phone shows a real book cover instead of a blank panel or a generic clock. You can glance at your phone and instantly know what you were reading, and it looks genuinely good sitting on a table.</p>
+      <p style="margin:0 0 14px 0; color:#374151;">The app is free. There are no subscriptions, no advertisements inside your books, and no account to create. Everything you need to get started is available from the download page linked on this page.</p>
+      <p style="margin:0; color:#374151;">This page exists to guide you from "I found this project" to "I am reading a book with my cover on the cover screen" without any technical steps. If you can download a file and open it, you can do this.</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">📚 What It Does For You</h2>
+      <p style="margin:0 0 16px 0; color:#374151;">Performatively is designed around a small number of things it does very well. Here is what you can expect once it is running:</p>
+      <ul style="margin:0 0 8px 0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>Shows your book cover on the cover screen.</strong> The cover of the book you are reading is displayed on the outer display of your Galaxy Z Fold 8, so your phone reflects what you are reading.</li>
+        <li style="margin-bottom:10px;"><strong>Comfortable reading on the big screen.</strong> Text is laid out for the wide inner display with generous margins, adjustable text size, and a calm reading surface that is easy on the eyes.</li>
+        <li style="margin-bottom:10px;"><strong>Handles the books you already own.</strong> Import your own ebook files from your computer and keep them in a tidy library that remembers where you stopped.</li>
+        <li style="margin-bottom:10px;"><strong>Remembers your place.</strong> Close the app, close the phone, come back later, and you continue exactly where you left off.</li>
+        <li style="margin-bottom:10px;"><strong>Adjusts to your taste.</strong> Choose light, dark, or warm paper-style backgrounds, change the font size, and tune the line spacing until reading feels right.</li>
+        <li style="margin-bottom:10px;"><strong>Keeps the cover screen tidy.</strong> Only the cover is shown, without notifications or clutter covering it up.</li>
+        <li style="margin-bottom:0;"><strong>Works offline.</strong> Once your books are in your library, you do not need an internet connection to read.</li>
+      </ul>
+    </section>
+
+    <section style="background:#eef2ff; border-radius:16px; padding:26px; margin:26px 0; box-shadow:0 4px 18px rgba(79,70,229,0.10); border:1px solid #e0e7ff;">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">⬇️ Download Performatively</h2>
+      <p style="margin:0 0 16px 0; color:#374151; font-size:1.05rem;"><strong>Visit this link to download the application.</strong></p>
+      <p style="margin:0 0 20px 0;">
+        <a href="https://github.com/ThalioLeonardo/performatively-releases" style="display:inline-block; background:linear-gradient(135deg,#059669,#10b981); color:#ffffff; text-decoration:none; font-size:1.05rem; font-weight:700; padding:15px 30px; border-radius:12px; box-shadow:0 8px 20px rgba(5,150,105,0.30);">📥 Open the Download Page</a>
+      </p>
+      <p style="margin:0 0 12px 0; color:#374151;">The link above takes you to the official download page for Performatively. Everything you need is there, including the newest version of the app for Windows. Always use this page rather than a link from somewhere else, so you know you are getting the current, unmodified release.</p>
+      <p style="margin:0; color:#374151;">If the page shows more than one item, look for the most recent one and download it. Larger downloads can take a few minutes on a slow connection, so let the download finish completely before you try to open anything.</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">🪟 Getting Started On Windows</h2>
+      <p style="margin:0 0 16px 0; color:#374151;">Follow these steps in order. Each one is short, and nothing here requires technical knowledge.</p>
+      <ol style="margin:0 0 10px 0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:12px;"><strong>Open the download page.</strong> Use the download button above. Your web browser will open the Performatively download page.</li>
+        <li style="margin-bottom:12px;"><strong>Download the application.</strong> Choose the most recent download listed on the page and let your browser save it. Most browsers save files to a folder called Downloads by default.</li>
+        <li style="margin-bottom:12px;"><strong>Find the file.</strong> Open the Downloads folder on your computer. On Windows, you can press the Windows key, type Downloads, and press Enter.</li>
+        <li style="margin-bottom:12px;"><strong>Open it.</strong> Click the downloaded file to start Performatively. If Windows shows a blue or yellow security box asking whether you want to allow the app to run, choose the option to run or allow it. This is the standard Windows prompt for software you downloaded yourself.</li>
+        <li style="margin-bottom:12px;"><strong>Prepare for your phone.</strong> Performatively is used together with your Galaxy Z Fold 8. Follow the setup guidance shown on screen to connect the app to your phone and to allow it to display on the cover screen.</li>
+        <li style="margin-bottom:12px;"><strong>Add your first book.</strong> When the app asks you to add a book, point it at the ebook file you already own, or browse to the folder where your books are stored.</li>
+        <li style="margin-bottom:0;"><strong>Start reading.</strong> Open the book. Close your phone and take a look at the cover screen. Your cover should now be visible.</li>
+      </ol>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">🔧 If Something Does Not Work</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">Most problems with a new app are solved by one of the simple checks below. Try them in order.</p>
+      <ul style="margin:0 0 8px 0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>The download did not finish.</strong> Delete the partial file, return to the download page, and download it again. A download that stops halfway will not open correctly.</li>
+        <li style="margin-bottom:10px;"><strong>Nothing happens when you click the file.</strong> Make sure the download has completely finished before clicking. Wait until the browser stops showing progress.</li>
+        <li style="margin-bottom:10px;"><strong>Windows asks for permission.</strong> This is normal for anything you download. Allow it so the app can start.</li>
+        <li style="margin-bottom:10px;"><strong>The cover is not showing on the cover screen.</strong> Check the setting that lets Performatively display on the outer display of your phone, then close your phone fully and turn the screen on again.</li>
+        <li style="margin-bottom:10px;"><strong>Your book did not appear in your library.</strong> Confirm that the file you chose is the ebook itself and not a folder or a shortcut.</li>
+        <li style="margin-bottom:0;"><strong>Still stuck?</strong> Go back to the download page and use the project's issue tracker to describe what happened. Include the message you saw on screen. Real users and the developer read those reports and fix problems regularly.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">📋 What You Need</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">Performatively is light and undemanding. To get the most out of it, you will want:</p>
+      <ul style="margin:0 0 8px 0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:10px;">A Windows computer with a standard, up-to-date version of Windows 10 or Windows 11.</li>
+        <li style="margin-bottom:10px;">A Galaxy Z Fold 8 paired with that computer, so the app can display your cover on the cover screen.</li>
+        <li style="margin-bottom:10px;">At least a couple of gigabytes of free space, which is plenty for the app and a modest library of books.</li>
+        <li style="margin-bottom:10px;">Your own ebook files. Performatively reads books you already have; it does not sell them.</li>
+        <li style="margin-bottom:0;">A stable internet connection for the one-time download. Reading itself works offline.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">💡 Small Tips For A Better Experience</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">These are optional, but readers who use the app every day tend to do them.</p>
+      <ul style="margin:0 0 8px 0; padding-left:22px; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>Pick a cover you like.</strong> The cover screen is always visible, so the book you choose to read next is also the artwork on the front of your phone. Choose accordingly.</li>
+        <li style="margin-bottom:10px;"><strong>Set your text size early.</strong> Spend thirty seconds adjusting font size and spacing before you start a long book. Future reading will feel much better.</li>
+        <li style="margin-bottom:10px;"><strong>Use a warm background at night.</strong> A softer background makes late reading easier on the eyes and reduces glare in a dark room.</li>
+        <li style="margin-bottom:0;"><strong>Keep a few books ready.</strong> Adding two or three books at once means you never finish a chapter and find yourself with nothing to read.</li>
+      </ul>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">🔄 Staying Up To Date</h2>
+      <p style="margin:0 0 14px 0; color:#374151;">Performatively is a small project that improves over time. New versions bring smoother reading, better cover screen behaviour, and fixes for anything users report.</p>
+      <p style="margin:0 0 14px 0; color:#374151;">To update, simply visit the same download page again and download the newest item listed there. You do not need to remove your existing books or settings; your library stays where it is. It is a good habit to check the page every month or so, especially before you start a long book.</p>
+      <p style="margin:0; color:#374151;">Because this is a free project, the best way to help is to report problems clearly and to tell the developer what you like. Feedback is what shapes the next release.</p>
+    </section>
+
+    <section style="background:#ffffff; border-radius:16px; padding:26px 26px 18px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+      <h2 style="font-size:1.4rem; font-weight:700; color:#111827; margin:0 0 12px 0;">❓ Common Questions</h2>
+      <p style="margin:0 0 14px 0; color:#374151;"><strong>Is Performatively really free?</strong><br>Yes. There is no cost, no subscription, and no account to sign up for.</p>
+      <p style="margin:0 0 14px 0; color:#374151;"><strong>Do I need to know anything about computers?</strong><br>No. If you can download a file and click it to open it, you have everything you need. The steps above cover the entire process.</p>
+      <p style="margin:0 0 14px 0; color:#374151;"><strong>Why is the cover screen important?</strong><br>Because it is the part of a folding phone people actually see when the phone is closed. Showing your book cover there makes the device feel personal and turns a blank panel into something meaningful.</p>
+      <p style="margin:0 0 14px 0; color:#374151;"><strong>Does it work without internet?</strong><br>Reading and the cover screen work offline. You only need the internet to download the app and to check for updates.</p>
+      <p style="margin:0 0 14px 0; color:#374151;"><strong>Where do my books come from?</strong><br>From you. Performatively reads the ebook files you already own and keeps them in one tidy library.</p>
+      <p style="margin:0; color:#374151;"><strong>Where do I get the app?</strong><br>Visit the official download page below. It is the only place you should download Performatively from.</p>
+      <p style="margin:20px 0 0 0;">
+        <a href="https://github.com/ThalioLeonardo/performatively-releases" style="display:inline-block; background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#ffffff; text-decoration:none; font-size:1.02rem; font-weight:700; padding:15px 30px; border-radius:12px; box-shadow:0 8px 20px rgba(79,70,229,0.32);">⬇️ Go To The Download Page</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center; margin-top:34px; padding-top:22px; border-top:1px solid #e5e7eb;">
+    <p style="font-size:0.95rem; color:#6b7280; margin:0 0 8px 0;">Performatively · a free e-reader for the Galaxy Z Fold 8 that shows your book cover on the cover screen.</p>
+    <p style="font-size:0.9rem; color:#9ca3af; margin:0;">Downloads and releases: <a href="https://github.com/ThalioLeonardo/performatively-releases" style="color:#4f46e5; text-decoration:underline;">performatively-releases</a></p>
+  </footer>
+
+</div>
+
 </body>
 </html>
